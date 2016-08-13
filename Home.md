@@ -9,6 +9,13 @@ Some sample commands
 
     git log --oneline --decorate --all --graph
     git checkout
+    
+    git add -A - Any new/modified/deleted files will be added to staging area
+
+    git add .
+    git add --ignore-removal . (stage new/modified files)
+    git add -u  stage modifiled and deleted files only
+    
 
 https://github.com/kentcdodds/cross-env
 
